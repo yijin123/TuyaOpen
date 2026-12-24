@@ -51,6 +51,12 @@ choice
             rsource "./RDK_X5/Kconfig"
         endif
 
+    config BOARD_CHOICE_T113
+        bool "T113"
+        if (BOARD_CHOICE_T113)
+            rsource "./T113/Kconfig"
+        endif
+
 # <new-board-add: This line cannot be deleted or modified>
 
 endchoice

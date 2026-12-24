@@ -23,7 +23,7 @@ if(NOT EXISTS "${DOT_CONFIG_DIR}/${CMAKE_CONFIG}")
     message(STATUS "[KCONFIG] Use dot-config to generate cmake-config.")
     execute_process(
         COMMAND
-        python ${KCONFIG_TOOLS}/conf2cmake.py -c "${DOT_CONFIG_DIR}/${DOT_CONFIG}" -o "${DOT_CONFIG_DIR}/${CMAKE_CONFIG}"
+        ${TOS_PYTHON} ${KCONFIG_TOOLS}/conf2cmake.py -c "${DOT_CONFIG_DIR}/${DOT_CONFIG}" -o "${DOT_CONFIG_DIR}/${CMAKE_CONFIG}"
         )
 endif()
 
@@ -36,6 +36,6 @@ if(NOT EXISTS "${HEADER_DIR}/${HEADER_FILE}")
     file(MAKE_DIRECTORY "${HEADER_DIR}")
     execute_process(
         COMMAND
-        python ${KCONFIG_TOOLS}/conf2h.py -c "${DOT_CONFIG_DIR}/${DOT_CONFIG}" -i "${HEADER_IN_PATH}" -p "${HEADER_PARAM_LIST}" -o "${HEADER_DIR}/${HEADER_FILE}"
+        ${TOS_PYTHON} ${KCONFIG_TOOLS}/conf2h.py -c "${DOT_CONFIG_DIR}/${DOT_CONFIG}" -i "${HEADER_IN_PATH}" -p "${HEADER_PARAM_LIST}" -o "${HEADER_DIR}/${HEADER_FILE}"
         )
 endif()

@@ -1,0 +1,8 @@
+#ifndef TUYA_CONFIG_SECRETS_H_
+#define TUYA_CONFIG_SECRETS_H_
+
+#define TUYA_PRODUCT_ID      "replace-with-product-id"
+#define TUYA_OPENSDK_UUID    "replace-with-tuyaopen-uuid"
+#define TUYA_OPENSDK_AUTHKEY "replace-with-tuyaopen-authkey"
+
+#endif /* TUYA_CONFIG_SECRETS_H_ */
